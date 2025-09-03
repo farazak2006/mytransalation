@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>English → Spanish</title>
+<link rel="stylesheet" href="C:\Users\faraz\Desktop\frz\CB\style.css"/>
+<script>window.TARGET_LANG="es"; window.LANG_LABEL="Spanish";</script>
+</head><body>
+<header class="container"><a id="home-link" href="C:\Users\faraz\Desktop\frz\CB\index.html" class="badge">← Home</a><h1 id="title"></h1><div class="small">English → <span id="badge" class="badge"></span></div></header>
+<main class="container card">
+  <div class="row">
+    <section class="section"><label class="small" for="input">Enter English text</label><textarea id="input" rows="10"></textarea>
+      <div class="controls"><button id="btn-translate">Translate</button><button id="btn-clear">Clear</button></div>
+    </section>
+    <section class="section"><label class="small" for="output">Translated text</label><textarea id="output" rows="10" readonly></textarea>
+      <div class="controls"><select id="voice-select"></select><button id="btn-speak">Speak</button><button id="btn-copy">Copy</button></div>
+    </section>
+  </div>
+  <div class="hr"></div><p class="small">Note: free endpoints may rate-limit; use your own key for production.</p>
+</main>
+<script src="C:\Users\faraz\Desktop\frz\CB\api.js"></script><script src="C:\Users\faraz\Desktop\frz\CB\app.js"></script>
+</body></html>

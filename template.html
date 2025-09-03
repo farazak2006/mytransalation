@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title><!-- set by JS --></title>
+  <link rel="stylesheet" href="C:\Users\faraz\Desktop\frz\CB\style.css"/>
+  <script>
+    // CHANGE THESE TWO LINES WHEN DUPLICATING:
+    window.TARGET_LANG = "xx";          // e.g., "ru"
+    window.LANG_LABEL  = "Language";    // e.g., "Russian"
+  </script>
+</head>
+<body>
+  <header class="container">
+    <a id="home-link" href="../index.html" class="badge">← Home</a>
+    <h1 id="title">Translator</h1>
+    <div class="small">English → <span id="badge" class="badge"></span></div>
+  </header>
+
+  <main class="container card">
+    <div class="row">
+      <section class="section">
+        <label for="input" class="small">Enter English text</label>
+        <textarea id="input" rows="10" placeholder="Type or paste your English text here..."></textarea>
+        <div class="controls">
+          <button id="btn-translate">Translate</button>
+          <button id="btn-clear">Clear</button>
+        </div>
+      </section>
+
+      <section class="section">
+        <label for="output" class="small">Translated text</label>
+        <textarea id="output" rows="10" readonly placeholder="Your translation will appear here..."></textarea>
+        <div class="controls">
+          <select id="voice-select" title="Voice"></select>
+          <button id="btn-speak">Speak</button>
+          <button id="btn-copy">Copy</button>
+        </div>
+      </section>
+    </div>
+    <div class="hr"></div>
+    <p class="small">Note: Free/public translation endpoints may rate-limit. For production, use your own API credentials or host your own LibreTranslate instance.</p>
+  </main>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
